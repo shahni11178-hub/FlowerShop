@@ -1,0 +1,112 @@
+<script type="text/javascript">
+
+
+
+	// Object In array -> Assign Array in Object keys. 
+
+
+	let obj=
+			{
+				"name":"Kanak",
+				"subject":['java','c++','js'],
+				"course":"B.tech"
+			}
+
+	document.write(`<h3>Print Object in Array Simple Formate</h3>`);
+		for(let i in obj)
+		{
+			document.write(`${i} : ${obj[i]}<br>`)
+		}
+
+
+	document.write(`<hr><h3>Print Object in Array Table Formate</h3>`);
+		document.write("<table border='2px'>")
+		for(let i in obj)
+		{
+			document.write(`<tr><th>${i}</th><td> ${obj[i]}</td></tr>`)
+		}
+		document.write("</table>")
+	// obj[name] = kanak
+	// obj[subject] = ['java','c++','js']
+	// obj[course] = B.tech
+
+
+	document.write(`<hr></br><h3>Object in Array -> Before Declare Keys  than Assign Values</h3>`);
+
+		let obj2=
+				{
+					name:"",
+					subject:[],
+					course:""
+				}
+		obj2.name = "kanak"
+		obj2.subject = ['java','c++','js']
+		obj2.course = "B.tech"
+		for(let i in obj2)
+			{
+				document.write(`${i} : ${obj2[i]}<br>`)
+			}
+		
+
+
+//Object in Function ->  Make a Function in Object keys. 
+
+		var obj1 = {
+			Fname : "Kanak",
+			Lname : "Sharma",
+			Age	  : 25,
+			Fullname: function ()  // Object Method
+			{
+				return 	this.Fname + " " + this.Lname // Kanak Sharma
+			}
+		}
+
+
+	document.write(`<hr></br><h3>Object in Function ->  Make a Function in Object keys.</h3>`);
+
+		for(let i in obj1)
+		{
+			document.write(`${i} : ${obj1[i]}<br>`)
+		}
+
+		document.write(obj1.Fullname()+"</br>");//Function Key individually print krni pdegi because key ke ander pura function store ho gya iss wjah se function ki puri codding print hone lagegi in For in Loop.
+
+
+
+</script>
+
+<!--
+
+	//FUNTION
+		
+	 function myfun(a,b)
+		{
+			console.log("Hello")
+			console.log("world")
+			console.log(a+b)
+		}
+
+		let a = parseInt(prompt("Enter a Value"))
+		let b = parseInt(prompt("Enter a Value"))
+		myfun(a,b);
+
+		function myfun1(a,b)
+		{
+			 a+b;
+		}
+
+
+		let num = myfun1(a,b)
+		console.log(num) 
+
+
+		function myfun1(a,b,c,d)
+		{
+			return a+b+c+d;
+		}
+
+
+		let num = myfun1(4,6,7)
+		console.log(num)
+
+		-->
